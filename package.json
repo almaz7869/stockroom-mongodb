@@ -1,0 +1,10 @@
+{
+  "name": "stockroom-mongodb-inventory",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Inventory dashboard backed by MongoDB and a Node.js API",
+  "scripts": { "start": "node server.js", "seed": "node scripts/seed.js" },
+  "engines": { "node": ">=20" },
+  "dependencies": { "mongodb": "^7.9.0" }
+}
